@@ -4,12 +4,12 @@ Sistem pencatatan dan pengelolaan utang berbasis web dengan PHP, MySQL, dan Boot
 
 ## Fitur
 
-- **Dashboard** — Ringkasan total data utang, nominal, sisa, lunas, dan belum lunas
-- **Data Utang** — CRUD data utang (tambah, lihat detail, edit, hapus)
-- **Pembayaran Cicilan** — Catat pembayaran lengkap dengan bukti upload
-- **Riwayat Pembayaran** — Riwayat semua pembayaran dengan pencarian
-- **Laporan** — Export Excel dan cetak PDF
-- **Dark Theme** — Tampilan glassmorphism dengan efek ripple
+- **Dashboard** Ringkasan total data utang, nominal, sisa, lunas, dan belum lunas
+- **Data Utang** CRUD data utang (tambah, lihat detail, edit, hapus)
+- **Pembayaran Cicilan** Catat pembayaran lengkap dengan bukti upload
+- **Riwayat Pembayaran** Riwayat semua pembayaran dengan pencarian
+- **Laporan** Export Excel dan cetak PDF
+- **Dark Theme** Tampilan glassmorphism dengan efek ripple
 
 ## Teknologi
 
