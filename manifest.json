@@ -1,0 +1,26 @@
+{
+  "name": "Manajemen Utang",
+  "short_name": "Utangku",
+  "description": "Aplikasi pencatatan dan manajemen utang",
+  "start_url": "/Manajeman-Utang/dashboard.php",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0a0e1a",
+  "theme_color": "#0a0e1a",
+  "scope": "/Manajeman-Utang/",
+  "icons": [
+    {
+      "src": "/Manajeman-Utang/assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/Manajeman-Utang/assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "splash_pages": null
+}

@@ -1,0 +1,32 @@
+CREATE DATABASE IF NOT EXISTS db_manajemanutang;
+USE db_manajemanutang;
+
+CREATE TABLE utang (
+    id INT(11) AUTO_INCREMENT PRIMARY KEY,
+    nama_pemberi VARCHAR(255) NOT NULL,
+    nominal DECIMAL(15,2) NOT NULL,
+    deskripsi TEXT,
+    tanggal DATE NOT NULL,
+    status ENUM('lunas', 'belum_lunas') DEFAULT 'belum_lunas',
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
+);
+
+CREATE TABLE pembayaran (
+    id INT(11) AUTO_INCREMENT PRIMARY KEY,
+    utang_id INT(11) NOT NULL,
+    nominal DECIMAL(15,2) NOT NULL,
+    tanggal DATE NOT NULL,
+    catatan TEXT,
+    bukti VARCHAR(255) DEFAULT NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    FOREIGN KEY (utang_id) REFERENCES utang(id) ON DELETE CASCADE
+);
+
+CREATE TABLE users (
+    id INT(11) AUTO_INCREMENT PRIMARY KEY,
+    username VARCHAR(50) NOT NULL UNIQUE,
+    email VARCHAR(100) NOT NULL UNIQUE,
+    password VARCHAR(255) NOT NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
